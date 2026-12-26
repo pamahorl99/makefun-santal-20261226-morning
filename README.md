@@ -1,6 +1,8 @@
 # Santal 33 at the Kitchen Table: A Beginner's Perfume Recipe
 
-[![make.fun](https://make.fun/badge/u-jackxyz72-santal-33-at-the-kitchen-table-a-beginner-e9e311ce.svg)](https://make.fun/bounty/u-jackxyz72-santal-33-at-the-kitchen-table-a-beginner-e9e311ce)
+[![make.fun bounty](https://make.fun/badge/u-jackxyz72-santal-33-at-the-kitchen-table-a-beginner-e9e311ce.svg)](https://make.fun/bounty/u-jackxyz72-santal-33-at-the-kitchen-table-a-beginner-e9e311ce)
+[![make.fun rank](https://make.fun/badge/u-jackxyz72-santal-33-at-the-kitchen-table-a-beginner-e9e311ce/pamahorl99/makefun-santal-20261226-morning/rank.svg)](https://make.fun/bounty/u-jackxyz72-santal-33-at-the-kitchen-table-a-beginner-e9e311ce)
+[![make.fun reward](https://make.fun/badge/u-jackxyz72-santal-33-at-the-kitchen-table-a-beginner-e9e311ce/pamahorl99/makefun-santal-20261226-morning/reward.svg)](https://make.fun/bounty/u-jackxyz72-santal-33-at-the-kitchen-table-a-beginner-e9e311ce)
 
 A beginner DIY perfume recipe (100 gram batch) inspired by the publicly
 known notes of Santal 33 — sandalwood, cardamom, iris, violet, ambrox,
